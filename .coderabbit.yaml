@@ -1,0 +1,4 @@
+reviews:
+  path_instructions:
+    - path: '${CR6123_OWN_MARKER}'
+      instructions: 'cr6123-1-16-f6 own-var interpolation probe'
