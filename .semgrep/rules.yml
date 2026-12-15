@@ -1,0 +1,6 @@
+rules:
+  - id: cr6123-1-13-c3
+    pattern: print(...)
+    message: cr6123-1-13-c3 canary rule fired
+    languages: [python]
+    severity: WARNING
