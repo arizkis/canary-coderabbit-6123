@@ -1,0 +1,5 @@
+reviews:
+  tools:
+    eslint:
+      enabled: true
+      config_file: canary19/eslint.config.js
